@@ -147,6 +147,15 @@ ease;
 }
 
 
+.hero_section-home-update{
+    width: 100%;
+    /* height: 100%; */
+    background-image: url(../images/NewHero.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-bottom: 70px;
+}
 
 /* ----------- MOBILE MENU ----------- */
 .mobile-btn {
@@ -412,6 +421,7 @@ ease;
 
 /*-- ----------------------------------- Book Slider Section ----------------------------------- */
 
+
 .book_slider {
     width: 100%;
     /* height: 100vh; */
@@ -495,7 +505,7 @@ ease;
 
 .icon_box {
     width: 100%;
-        padding: 50px 0px;
+        padding: 30px 0px;
     background-color: #10133b;
     display: flex;
     align-items: center;
@@ -1132,6 +1142,11 @@ ease;
 
 
 /* Waqar Pro */
+
+
+.nav-tabs .nav-item {
+    margin: 0px 5px;
+}
 .book-slider-container.update {
     background: transparent;
     padding: 0px 0px;
@@ -1193,8 +1208,8 @@ ease;
 }
 .publishing-section h3 {
     font-size: 37px;
-    font-weight: 600;
-    color: #4360d1;
+    font-weight: 700;
+    color: #59d8e7;
 }
 .publish-card h5 {
     font-size: 23px;
@@ -1415,7 +1430,7 @@ color: #fff !important;
     width: 100%;
     height: 100%;
     /* border: 2px solid green; */
-    padding: 40px 50px;
+    padding: 40px 80px;
 }
 .con_right_content {
     /* border: 1px solid purple; */
@@ -1461,8 +1476,9 @@ color: #fff !important;
     text-indent: 12px;
     letter-spacing: .5px;
     font-size: 15px;
+    color: #f9f9f9;
     border: 2px solid #10133b;
-    background-color: #eff1f4;
+    background-color: #161e34;
     /* background-color: hsl(213, 36%, 95%); */
 }
 #con_textarea {
@@ -1683,6 +1699,48 @@ color: #fff !important;
 
 /* Tablet */
 @media (min-width: 768px) and (max-width: 1024px) {
+    .left-hero-text .hero_text-left .hero_text_heading-3 h1 {
+    font-size: 40px;
+    }
+    .left-child .left-hero-text .hero_text-left .hero_text_heading h1 {
+    font-size: 40px;
+    }
+    .look-book h1 {
+    font-size: 34px;
+    }
+    .expert-heading {
+    padding-top: 20px;
+}
+.expert-heading h1 {
+     font-size: 34px;
+}
+.expert-img img {
+    width: 100%;
+    margin-top: 10px;
+}
+   #bookTabs .nav-item {
+      margin-top: 10px;
+}
+    .right-hero {
+    padding-top: 0px;
+}
+    .process-heading {
+        font-size: 40px;
+}
+    .right-hero img {
+    width: 60%;
+    margin: 0 auto;
+    display: block;
+}
+    
+.left-hero-text .hero_text-left .hero_text_heading-4 h1 {
+    font-size: 45px;}
+
+    .right-hero.writing img {
+    width: 43%;
+     margin: 0 auto;
+    display: block;
+}
 .navbar.navbar-expand-lg.navbar-light.custom-nav {
     margin-top: 10px;
 }
@@ -1710,14 +1768,14 @@ color: #fff !important;
     padding-left: 10px;
 }
 .master h1 {
-    font-size: 35px;
+    font-size: 34px;
 }
 .master p {
     font-size: 18px;
 }
 .first-step h1 {
 
-    font-size: 35px;
+    font-size: 34px;
 }
 .first-right .btn-primary {
  
@@ -1728,7 +1786,8 @@ color: #fff !important;
     padding-top: 100px;
 }
 .process-title {
-    font-size: 26px;
+    font-size: 24px;
+    width: 90%;
 }
 .process-text {
     font-size: 20px;
@@ -1736,6 +1795,73 @@ color: #fff !important;
 }
 /* Mobile Devices (up to 767px) */
 @media (max-width: 767px) {
+    .navbar-light .navbar-toggler {
+    color: rgb(87 30 30 / 94%);
+    border-color: rgb(0 0 0 / 77%);
+}
+    #bookTabs .nav-item {
+       margin-top: 20px;
+    display: block;
+    width: 100%;
+}
+    .left-hero-text .hero_text-left .hero_text_heading-3 h1 {
+    font-size: 30px;
+    }
+    .author-section {
+    width: 100%;
+    /* height: 100%; */
+    background-image: url(../images/Phone-change.png);
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+    padding-bottom: 225px;
+    }
+    .expert-heading {
+    padding-top: 30px;
+    padding-bottom: 70px;
+}
+.expert-heading h1 {
+ 
+    font-size: 30px;
+}
+    .look-book h1 {
+    font-size: 30px;
+    }
+    .left-child .left-hero-text .hero_text-left .hero_text_heading h1 {
+    font-size: 30px;
+    }
+    .left-child {
+    padding: 30px 0px;
+}
+    .left-hero-text .hero_text-left .hero_text_heading-2 h1 {
+    font-size: 40px;
+      padding-top: 10px;
+}
+     .left-hero-text .hero_text-left .hero_text_heading-2 h2 {
+ 
+    width: 100%;
+    text-align: center;
+}
+.process-text {
+    
+    font-size: 18px;
+}
+    .left-hero-text .hero_text-left .hero_text_heading-4 h2 {
+      width: 100%;
+    text-align: center;
+}
+.left-hero-text .hero_text-left .hero_text_heading-4 h1 {
+    font-size: 40px;
+    color: #10133b;
+    font-weight: 600;
+    letter-spacing: 1px;
+    word-spacing: 3px;
+    text-align: left;
+    padding-top: 25px;
+}
+    .first-right {
+    margin-bottom: 80px;
+}
 .left-hero {
     padding-top: 50px;
     padding-left: 0px;
@@ -1745,11 +1871,10 @@ color: #fff !important;
 }
 .master h1 {
     font-size: 35px;
-    text-align: center;
+   
 }
 .master p {
     font-size: 20px;
-    text-align: center;
 }
   .flip_book_img iframe{
     width: 320px;
@@ -1765,12 +1890,31 @@ color: #fff !important;
         margin: 0 auto;
 
 }
+
 .hero_text {
     padding-top: 50px;
     padding-left: 3px;
 }
+.what_box_btns {
+    text-align: center;
+}
 .first-step h1 {
-    font-size: 35px;
+    font-size: 30px;
+}
+.master-right img {
+    
+    margin-top: 30px;
+}
+.process-heading{
+    font-size: 40px;
+}
+.process-title {
+     font-size: 22px;
+             width: 90%;
+}
+.dream {
+
+    padding: 18px 15px;
 }
     .logo-img {
         padding-left: 0px;
